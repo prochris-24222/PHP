@@ -38,8 +38,3 @@ The CAT asks for snapshots of the running application, including validation, a c
 3. `03-live-calculation.png` — choose 2 days, one workshop, the second workshop, and lunch. The total should be **KSh 4,850** (1,000 + 1,000 + 750 + 1,000 + 600).
 4. `04-confirmation.png` — submit valid sample details and show the PHP-generated confirmation with the same total.
 
-Keep screenshots in a `snapshots` folder in the project ZIP. Use sample data rather than personal contact information.
-
-## Submission
-
-Rename the final ZIP as `AdmissionNumber_WADII_Project.zip`, replacing `AdmissionNumber` with your own admission number.
